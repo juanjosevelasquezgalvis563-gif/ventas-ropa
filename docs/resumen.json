@@ -1,0 +1,48 @@
+{
+  "generado": "2026-11-30T16:06:28",
+  "registros": 30,
+  "unidades": 43,
+  "total_neto": 5143950.0,
+  "descuento_promedio": 5.17,
+  "satisfaccion_promedio": 3.9,
+  "total_por_categoria": {
+    "Pantalones y Jeans": 1944750.0,
+    "Chaquetas y Abrigos": 1241000.0,
+    "Calzado": 944000.0,
+    "Camisetas y Tops": 740800.0,
+    "Accesorios": 273400.0
+  },
+  "total_por_ciudad": {
+    "Pereira": 1474650.0,
+    "Bogota": 1407000.0,
+    "Bucaramanga": 802500.0,
+    "Barranquilla": 706500.0,
+    "Cali": 474500.0,
+    "Medellin": 278800.0
+  },
+  "total_por_canal": {
+    "Tienda Fisica": 2769150.0,
+    "App Movil": 1155800.0,
+    "Tienda Web": 765000.0,
+    "WhatsApp Ventas": 454000.0
+  },
+  "total_por_mes": {
+    "2025-01": 292750.0,
+    "2025-02": 637400.0,
+    "2025-03": 795500.0,
+    "2025-04": 503500.0,
+    "2025-05": 117800.0,
+    "2025-06": 234000.0,
+    "2025-07": 201000.0,
+    "2025-08": 607000.0,
+    "2025-09": 708000.0,
+    "2025-10": 358500.0,
+    "2025-11": 45500.0,
+    "2025-12": 643000.0
+  },
+  "registros_por_estado": {
+    "Completada": 25,
+    "Devuelta": 3,
+    "Cancelada": 2
+  }
+}
