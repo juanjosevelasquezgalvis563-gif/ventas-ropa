@@ -1,0 +1,31 @@
+id_venta,fecha,ciudad,canal,categoria,producto,cantidad,precio_unitario,descuento_pct,total_neto,estado,satisfaccion
+V-001,2025-01-06,Pereira,Tienda Fisica,Pantalones y Jeans,Jean Slim Fit Stretch,1,145000,5,137750,Completada,5
+V-002,2025-01-23,Pereira,App Movil,Pantalones y Jeans,Jean Mom Fit Vintage,1,155000,0,155000,Completada,5
+V-003,2025-02-19,Pereira,App Movil,Chaquetas y Abrigos,Buzo Hoodie Algodon Perchado,3,130000,0,390000,Completada,3
+V-004,2025-02-21,Pereira,Tienda Fisica,Accesorios,Gorra Bordada Twill,1,42000,5,39900,Completada,5
+V-005,2025-02-23,Medellin,Tienda Web,Camisetas y Tops,Camiseta Oversize Estampada,1,68000,0,68000,Completada,5
+V-006,2025-02-24,Cali,App Movil,Pantalones y Jeans,Jean Mom Fit Vintage,1,155000,10,139500,Devuelta,2
+V-007,2025-03-08,Bogota,Tienda Fisica,Calzado,Tenis Running Ligero,2,260000,0,520000,Completada,4
+V-008,2025-03-25,Barranquilla,Tienda Fisica,Pantalones y Jeans,Jean Slim Fit Stretch,2,145000,5,275500,Completada,3
+V-009,2025-04-11,Bogota,Tienda Fisica,Pantalones y Jeans,Jean Mom Fit Vintage,2,155000,15,263500,Completada,5
+V-010,2025-04-20,Cali,Tienda Web,Pantalones y Jeans,Jean Slim Fit Stretch,1,145000,0,145000,Devuelta,2
+V-011,2025-04-29,Cali,Tienda Web,Calzado,Sandalias Planas Minimal,1,95000,0,95000,Completada,5
+V-012,2025-05-17,Medellin,App Movil,Camisetas y Tops,Top Deportivo DryFit,1,62000,10,55800,Completada,4
+V-013,2025-05-25,Pereira,Tienda Fisica,Camisetas y Tops,Top Deportivo DryFit,1,62000,0,62000,Completada,3
+V-014,2025-06-07,Barranquilla,Tienda Fisica,Calzado,Tenis Running Ligero,1,260000,10,234000,Completada,5
+V-015,2025-07-01,Bogota,App Movil,Accesorios,Gorra Bordada Twill,2,42000,0,84000,Cancelada,
+V-016,2025-07-12,Bogota,Tienda Web,Chaquetas y Abrigos,Buzo Hoodie Algodon Perchado,1,130000,10,117000,Completada,4
+V-017,2025-08-01,Bogota,Tienda Fisica,Camisetas y Tops,Polo Clasico Pique,1,85000,0,85000,Completada,4
+V-018,2025-08-03,Barranquilla,Tienda Fisica,Camisetas y Tops,Top Deportivo DryFit,1,62000,0,62000,Completada,4
+V-019,2025-08-11,Bogota,Tienda Fisica,Pantalones y Jeans,Jogger Cargo Urbano,1,120000,0,120000,Completada,5
+V-020,2025-08-21,Pereira,Tienda Web,Camisetas y Tops,Polo Clasico Pique,4,85000,0,340000,Completada,4
+V-021,2025-09-15,Pereira,WhatsApp Ventas,Chaquetas y Abrigos,Chaqueta Rompevientos Impermeable,2,175000,0,350000,Completada,3
+V-022,2025-09-18,Barranquilla,Tienda Fisica,Pantalones y Jeans,Pantalon Chino Gabardina,1,135000,0,135000,Completada,5
+V-023,2025-09-24,Medellin,Tienda Fisica,Pantalones y Jeans,Jean Mom Fit Vintage,1,155000,0,155000,Completada,3
+V-024,2025-09-30,Bogota,App Movil,Camisetas y Tops,Camiseta Oversize Estampada,1,68000,0,68000,Completada,5
+V-025,2025-10-04,Bucaramanga,App Movil,Pantalones y Jeans,Jean Mom Fit Vintage,2,155000,15,263500,Completada,3
+V-026,2025-10-09,Cali,Tienda Fisica,Calzado,Sandalias Planas Minimal,1,95000,0,95000,Completada,4
+V-027,2025-11-18,Bogota,Tienda Fisica,Accesorios,Cinturon Cuero Reversible,1,65000,30,45500,Completada,5
+V-028,2025-12-05,Bucaramanga,Tienda Fisica,Chaquetas y Abrigos,Blazer Casual Estructurado,2,240000,20,384000,Devuelta,2
+V-029,2025-12-07,Bogota,WhatsApp Ventas,Accesorios,Cinturon Cuero Reversible,2,65000,20,104000,Cancelada,2
+V-030,2025-12-30,Bucaramanga,Tienda Fisica,Pantalones y Jeans,Jean Mom Fit Vintage,1,155000,0,155000,Completada,4
